@@ -51,6 +51,7 @@ body {
   color: var(--text-color);
   background: var(--body-color);
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 .title {
@@ -656,4 +657,3 @@ footer .social a:hover {
     --subtitle-font-size: 1.125rem;
   }
 }
-/* medium devices: 767 > */
